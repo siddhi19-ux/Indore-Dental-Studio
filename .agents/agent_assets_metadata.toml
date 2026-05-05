@@ -1,0 +1,20 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "n8IX2B-eh5h-yoHjz9BSM"
+uri = "file://artifacts/dental-clinic/public/images/hero.png"
+type = "image"
+title = "ultra high end dental chair"
+
+[[generated]]
+id = "WnzNHQzFKRL7vPMgkEKZZ"
+uri = "file://artifacts/dental-clinic/public/images/doctor.png"
+type = "image"
+title = "professional doctor portrait"
+
+[[generated]]
+id = "mkdeWVW7lxBfsNv0Sg-s3"
+uri = "file://artifacts/dental-clinic/public/images/clinic.png"
+type = "image"
+title = "modern clinic interior"
